@@ -1,4 +1,4 @@
-# releases/#bulk
+# releases/bulk
 
 **Supported methods:** POST|GET
 
@@ -44,20 +44,19 @@ http://volontari.at/api/v1/users/18/library/music/videos.json?page=1
 
 http://volontari.at/api/v1/users/18/library/music/year_in_reviews.json?page=1
 
-# users/:user_id/library/music/year_in_reviews/:year.json
+# users/:user_id/library/music/year_in_reviews/:year
 
 ## Example
 
 http://volontari.at/api/v1/users/18/library/music/year_in_reviews/2014.json
 
-
-# users/:user_id/library/music/year_in_reviews/:year/top_releases.json
+# users/:user_id/library/music/year_in_reviews/:year/top_releases
 
 ## Example
 
 http://volontari.at/api/v1/users/18/library/music/year_in_reviews/2014/top_releases.json
 
-# users/:user_id/library/music/year_in_reviews/:year/top_tracks.json
+# users/:user_id/library/music/year_in_reviews/:year/top_tracks
 
 ## Example
 
