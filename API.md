@@ -7,6 +7,7 @@ Ordered by name ascending.
 ## Parameters
 
 **state:** available values: without_metadata, active (default: nil)
+
 **page:** Use it for pagination through metadata of response head.
 
 ## Example
